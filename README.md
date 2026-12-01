@@ -1,7 +1,7 @@
 # Online-Examination-System
-# Reg No:
-# Name:
-# Date:
+# Reg No: 212225230175
+# Name: Mohamed Hafees R
+# Date: 1-12-2026
 
 
 # AIM:
@@ -37,6 +37,7 @@ Specifying the context and requirements of a system
 
 → Modeling the basic flow of events in a sina use case.
 
+<img width="833" height="757" alt="646234803-c7af8516-2a51-4205-a644-d2bd6a8982ec" src="https://github.com/user-attachments/assets/59de25ac-9ee3-49a4-a7f4-b811a542f8f2" />
 
 
 
@@ -56,6 +57,7 @@ Better understand the general overview of the schematics of an application.
 Visually express any specific needs of a system and disseminate that information throughout the business.
 
 Create detailed charts that…
+<img width="821" height="783" alt="646234944-ddb8fbca-6b9d-452f-87ff-133ce47b4eb1" src="https://github.com/user-attachments/assets/45cfc7f2-d41e-4d3b-901f-c568956740d6" />
 
 
 
@@ -65,6 +67,7 @@ A communication diagram offers the same information as a sequence diagram, but w
 
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
 
+<img width="815" height="702" alt="646235198-8dffe009-57c3-40c5-8573-e363652b747e" src="https://github.com/user-attachments/assets/5d820fc5-ce03-4838-9936-c4c6bc3f3edf" />
 
 
 
@@ -76,6 +79,7 @@ organization of the layered architecture within any UML classifier, such as a so
 
 A well-designed package diagram provides numerous benefits to those looking to create a visualization of their UML system or project.
 
+<img width="805" height="443" alt="646235471-171167cc-2939-4fe2-b1ce-ca08703c07df" src="https://github.com/user-attachments/assets/f36f0f1a-ad3f-4f39-aacd-9f52c1a9f6af" />
 
 
 
@@ -95,6 +99,7 @@ Demonstrate the logic of an algorithm.
 
 Describe the steps performed in a UML use case.
 
+<img width="650" height="764" alt="646235682-317a6771-ea67-473f-99ba-bdd3543512b6" src="https://github.com/user-attachments/assets/ac79d465-5e03-4192-895e-8729631fa14a" />
 
 
 
@@ -116,6 +121,7 @@ Model the logic of a sophisticated procedure, function, or operation. See how ob
 
 Plan and understand the detailed functionality of an existing or future scenario.
 
+<img width="754" height="750" alt="646235855-25e4f988-cb79-43aa-bd40-4fe9603b6c04" src="https://github.com/user-attachments/assets/9999d60d-7db7-4dbc-bebb-525dbebdeb38" />
 
 
 
